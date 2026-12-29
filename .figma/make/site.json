@@ -1,0 +1,10 @@
+{
+  "description": "An Islamic prayer companion for daily and monthly prayer times, Qibla direction, reminders, and duas, helping Muslims plan worship online or offline.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
